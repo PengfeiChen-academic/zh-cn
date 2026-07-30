@@ -1,5 +1,64 @@
 full_publications:
 
+  - title: "Performance Optimization of Liquid–Solid Nanogenerators With Fluorinated Alkyl Self-Assembled Monolayers"
+    link: "https://doi.org/10.1002/smll.74123"
+    authors: "Q. Ming, R. Han, Y. Xia, **P. Chen**, X. Zhang, C. Ye, T. Jiang"
+    journal: "Small"
+    year: 2026
+    id: "e74123"
+    extra_links:
+      - name: pdf
+        url: "https://onlinelibrary.wiley.com/doi/epdf/10.1002/smll.74123"
+      - name: support information
+        url: "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fsmll.74123&file=smll74123-sup-0001-SuppMat.docx"
+
+  - title: "High-Durability in-Phase-Stacked Triboelectric Nanogenerators with Dual-Roller Charge Enhancement for Ocean Energy Harvesting"
+    link: "https://doi.org/10.1002/aenm.70891"
+    authors: "W. Zhao, L. Liu, Y. Shang, X. Wang, R. Han, **P. Chen**, Z. L. Wang, T. Jiang"
+    journal: "Adv. Energy Mater."
+    year: 2026
+    id: "e70891"
+    extra_links:
+      - name: pdf
+        url: "https://advanced.onlinelibrary.wiley.com/doi/epdf/10.1002/aenm.70891"
+      - name: support information
+        url: "https://advanced.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Faenm.70891&file=aenm70891-sup-0001-SuppMat.docx"
+
+  - title: "A Hybrid Blue Energy Harvesting Device Based on Constant-Voltage Triboelectric Nanogenerator"
+    link: "https://doi.org/10.1002/adfm.74644"
+    authors: "W. He, W. Yan, **P. Chen**, X. Li, S. Zhao, Z. Li, B. Chen, Y. Jiang, T. Jiang, Z. L. Wang"
+    journal: "Adv. Funct. Mater."
+    year: 2026
+    id: "e74644"
+    extra_links:
+      - name: pdf
+        url: "https://advanced.onlinelibrary.wiley.com/doi/epdf/10.1002/adfm.74644"
+      - name: support information
+        url: "https://advanced.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fadfm.74644&file=adfm74644-sup-0001-SuppMat.docx"
+
+  - title: "All-cellulose triboelectric nanogenerators for sustainable energy harvesting and self-powered sensing in smart home applications"
+    link: "https://doi.org/10.1016/j.matt.2025.102633"
+    authors: "J. Chen, **P. Chen**, H. Du, X. Zhang, Y. Wang, X. Wang, X. Pan"
+    journal: "Matter"
+    year: 2025
+    id: "102633"
+    extra_links:
+      - name: pdf
+        url: "/zh-cn/uploads/pdf/Matter.pdf"
+
+  - title: "Columnar Structure Solid-Liquid Nanogenerator Based on Triboiontronics"
+    link: "https://www.sciencedirect.com/science/article/pii/S221128552600087X/pdfft?md5=7bca6ab3b871b50770983d5113d1c41a&pid=1-s2.0-S221128552600087X-main.pdf"
+    authors: "Y. Xia, C. Ye, R. Han, Q. Ming, **P. Chen**, X. Zhang, T. Jiang"
+    journal: "Nano Energy"
+    year: 2026
+    id: "111783"
+    extra_links:
+      - name: pdf
+        url: "https://www.sciencedirect.com/science/article/pii/S221128552600087X/pdfft?md5=7bca6ab3b871b50770983d5113d1c41a&pid=1-s2.0-S221128552600087X-main.pdf"
+      - name: support information
+        url: "https://ars.els-cdn.com/content/image/1-s2.0-S221128552600087X-mmc1.docx"
+
+
   - title: "Scalable, Lightweight, and Waterproof Unitary Fabric Triboelectric Nanogenerator for Bio‐and Natural Mechanical Energy Harvesting and Self‐Powered Sensing"
     link: "https://doi.org/10.1002/adfm.74388"
     authors: "**P. Chen**, W.Peng, W. Yang, S. Wang, Y. Wu, S. Chen, Y. Huang, C. Tsai, H. Lu, X. Wang, Y. Lai"
