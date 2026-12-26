@@ -20,12 +20,15 @@
   </div>
 
   {{/* Featured image */}}
+  {{ with $featured }}
   <div class="article-header  article-container mt-4 mb-4" >
     <div style="position: relative">
-      <img src="{{ $featured.RelPermalink }}"  class="featured-image" />
+      <img src="{{ .RelPermalink }}"  class="featured-image" />
     </div>
   </div>
 
+
+  {{ end }}
 
   <div class="article-header">
   </div>
