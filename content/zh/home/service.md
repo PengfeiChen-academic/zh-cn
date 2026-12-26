@@ -20,5 +20,7 @@ design:
  
  
 ---
-* Guest Editor for “Optimization Methods for Nanogenerator Design”, a Special issue of Electronics (ISSN 2079-9292), MDPI.
-* Reviewer for Nano Energy, ACS Applied Material& Interfaces, Soft Science, Sensor,
+
+* **Symposium Co-Chairs,** The 7th International Conference on Vibration and Energy Harvesting Applications, **Session Title:** Mechanical Energy Harvesting and Self-powered Sensing
+* **Early-Career Editorial Board Member,** Journal “**Soft Science**” (IF 15.9 Q1) and “**Research**” (IF 12.9, Q1)
+* **Journal Reviewer** for Advanced Functional Materials, Ocean Engineering, Energy Conversion & Management, Chemical Engineering Journal, Materials Science for Energy Technologies, Soft Science, Nano Energy etc.
