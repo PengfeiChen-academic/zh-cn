@@ -5,6 +5,7 @@ author_text: "**Pengfei Chen**, Ruoxing Wang, Eric Schmuck, Derui Wang, Daniel M
 date: 2026-07-03
 summary: ""
 featured: true
+weight: 1
 # 详情页面的 社交按钮图标 不展示 
 share: false
 
