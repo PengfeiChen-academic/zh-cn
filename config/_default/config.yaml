@@ -11,7 +11,7 @@ baseURL: 'https://pengfeichen-academic.github.io/zh-cn/' # Website URL
 ############################
 
 #defaultContentLanguage: en
-defaultContentLanguage: zh
+defaultContentLanguage: en
 hasCJKLanguage: false
 defaultContentLanguageInSubdir: false
 removePathAccents: true
