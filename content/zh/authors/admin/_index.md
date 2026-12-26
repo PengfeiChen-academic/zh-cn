@@ -79,6 +79,6 @@ superuser: true
 
 **Research topics:**
 
-Micro/Nano energy harvesting, Self-powered sensing, Marine IoT, Energy sustainability, Human-Machine Interface, Durability, Wearable electronics, Biomimetic systems
+Self-powered Intelligent Environmental Sensing, Micro/Nano energy harvesting, Marine IoT, Energy sustainability, Human-Machine Interface, Durability, Wearable electronics, Biomimetic systems
 
  
