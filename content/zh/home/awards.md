@@ -17,6 +17,7 @@ design:
  
 ---
 
+* Top 10 Research Advances in Nanogenerators, First Author of the Selected Publication. (2026)
 * National Scholarship for Doctoral Students, Ministry of Education of China                                       (2023)
 * Outstanding Doctoral Graduate, Beijing Ministry of Education                                                            (2023)
 * Pacemaker to Merit Student (Top 1%), University of Chinese Academy of Sciences, Beijing, China (2021)
