@@ -7,12 +7,22 @@ full_publications:
     year: 2026
     volume: "9"
     id: "1503"
+    extra_links:
+      - name: pdf
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893993/pdf/research.1503.pdf"
+      - name: support information
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/instance/13893993/bin/research.1503.f1.zip"
 
   - title: "High-Entropy Perovskite-Engineered Microcavity Electret Textile for High-Fidelity Acoustic Sensing and Emission"
     link: "https://doi.org/10.1021/acsnano.6c17730"
     authors: "**P. Chen**, Z.-X. Yan, W.-C. Peng, W.-C. Yang, T.-C. Wu, T.-Y. Ko, J.-W. Fong, D.-J. Jhan, S.-H. Chen, Y.-L. Huang, M.-Y. Lu, B. Shao, H.-J. Liu, X. Wang, Y.-C. Lai"
     journal: "ACS Nano"
     year: 2026
+    extra_links:
+      - name: pdf
+        url: "https://pubs.acs.org/doi/pdf/10.1021/acsnano.6c17730"
+      - name: support information
+        url: "https://ndownloader.figshare.com/files/72722849"
 
   - title: "Clinically compatible piezoelectric gauze for self-powered active wound healing"
     link: "https://doi.org/10.1126/sciadv.aej3957"
@@ -21,6 +31,11 @@ full_publications:
     year: 2026
     volume: "12 (50)"
     id: "eaej3957"
+    extra_links:
+      - name: pdf
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13850564/pdf/sciadv.aej3957.pdf"
+      - name: support information
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/instance/13850564/bin/sciadv.aej3957_sm.pdf"
 
   - title: "Charge-Trapping Bi-Modal Heterogeneous Triboelectric Films for Cardiovascular Implants in Liquid Environments"
     link: "https://doi.org/10.1002/adma.75877"
@@ -28,6 +43,11 @@ full_publications:
     journal: "Adv. Mater."
     year: 2026
     id: "e75877"
+    extra_links:
+      - name: pdf
+        url: "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.75877"
+      - name: support information
+        url: "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fadma.75877&file=adma75877-sup-0001-SuppMat.docx"
 
   - title: "Self-sustaining leadless intracardiac pacemaker powered by triboelectric nanogenerator"
     link: "https://doi.org/10.1126/sciadv.aef8903"
@@ -36,6 +56,11 @@ full_publications:
     year: 2026
     volume: "12 (34)"
     id: "eaef8903"
+    extra_links:
+      - name: pdf
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488899/pdf/sciadv.aef8903.pdf"
+      - name: support information
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/instance/13488899/bin/sciadv.aef8903_sm.pdf"
 
   - title: "Soft Robotics: Enabling Technologies, Applications, and Future Perspectives"
     link: "https://doi.org/10.3390/machines14070747"
@@ -44,6 +69,9 @@ full_publications:
     year: 2026
     volume: "14 (7)"
     id: "747"
+    extra_links:
+      - name: pdf
+        url: "https://www.mdpi.com/2075-1702/14/7/747/pdf"
 
   - title: "Scalable Manufacturing of Amino Acid-Based Piezoelectric Biocrystal Films"
     link: "https://doi.org/10.1002/smll.74257"
@@ -52,6 +80,11 @@ full_publications:
     year: 2026
     volume: "22 (45)"
     id: "e74257"
+    extra_links:
+      - name: pdf
+        url: "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.74257"
+      - name: support information
+        url: "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fsmll.74257&file=smll74257-sup-0001-SuppMat.docx"
 
   - title: "Performance Optimization of Liquid–Solid Nanogenerators With Fluorinated Alkyl Self-Assembled Monolayers"
     link: "https://doi.org/10.1002/smll.74123"
