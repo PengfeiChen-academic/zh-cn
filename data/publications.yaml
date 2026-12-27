@@ -1,5 +1,17 @@
 full_publications:
 
+  - title: "Deep Learning-Enabled Smart Controller Based on Triboelectric Nanogenerators for Portable Human-Machine Interfaces"
+    link: "https://doi.org/10.1002/smll.77273"
+    authors: "**P. Chen**, J.-W. Fong, W.-C. Peng, W.-C. Yang, T.-C. Wu, M.-H. Lu, Z.-X. Yan, Y.-T. Chen, T.-C. Lu, X. Wang, Y.-C. Lai"
+    journal: "Small"
+    year: 2026
+    id: "e77273"
+    extra_links:
+      - name: pdf
+        url: "https://onlinelibrary.wiley.com/doi/pdf/10.1002/smll.77273"
+      - name: support information
+        url: "https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fsmll.77273&file=smll77273-sup-0001-SuppMat.docx"
+
   - title: "System-Level Co-design of a Bidirectional Rotating Triboelectric–Electromagnetic Hybrid Nanogenerator for Self-Powered Marine Sensing"
     link: "https://doi.org/10.34133/research.1503"
     authors: "S. Zhang, R. Han, Z. Li, S. Lin, W. Zhao, W. Yan, **P. Chen**, Y. Jiang, Z. L. Wang, T. Jiang"
